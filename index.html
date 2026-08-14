@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FMS Plus & UNI FREIGHT 英文修订总表</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #2c3e50;
+    padding: 24px;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+  .doc-header {
+    background: linear-gradient(135deg, #1a5276, #2980b9);
+    color: #fff;
+    padding: 28px 32px;
+  }
+  .doc-header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .doc-header .subtitle {
+    font-size: 13px;
+    opacity: 0.85;
+    line-height: 1.5;
+  }
+  .doc-header .meta {
+    margin-top: 12px;
+    font-size: 12px;
+    opacity: 0.7;
+  }
+  .legend {
+    display: flex;
+    gap: 16px;
+    padding: 12px 32px;
+    background: #f8f9fb;
+    border-bottom: 1px solid #e8eaed;
+    font-size: 13px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .legend-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+  }
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    min-width: 1200px;
+  }
+  thead { display: none; }
+  .header-row {
+    background: #34495e;
+    color: #fff;
+  }
+  .header-row th {
+    padding: 12px 10px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .header-row th:first-child { text-align: center; width: 50px; }
+  .header-row th:nth-child(2) { width: 60px; text-align: center; }
+  .header-row th:nth-child(3) { width: 110px; }
+  .header-row th:nth-child(4) { width: 130px; }
+  .header-row th:nth-child(8) { width: 70px; }
+  .header-row th:nth-child(9) { width: 70px; }
+  .section-header td {
+    background: #eaf2f8;
+    color: #1a5276;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 16px;
+    border-top: 2px solid #2980b9;
+    border-bottom: 1px solid #d5dbdb;
+  }
+  .data-row td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ecf0f1;
+    vertical-align: top;
+    word-break: break-word;
+  }
+  .data-row td:first-child {
+    text-align: center;
+    font-weight: 600;
+    color: #7f8c8d;
+    font-size: 14px;
+  }
+  .data-row:hover {
+    background: #fbfcfd;
+  }
+  .data-row:nth-child(even) {
+    background: #fafbfc;
+  }
+  .data-row:nth-child(even):hover {
+    background: #f6f8fa;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .status-pending {
+    color: #e67e22;
+    font-weight: 600;
+  }
+  .doc-footer {
+    padding: 16px 32px;
+    background: #f8f9fb;
+    border-top: 1px solid #e8eaed;
+    font-size: 12px;
+    color: #95a5a6;
+    line-height: 1.8;
+  }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .container { box-shadow: none; border-radius: 0; }
+    .data-row:hover { background: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="doc-header">
+    <h1>FMS Plus &amp; UNI FREIGHT 英文修订总表</h1>
+    <div class="subtitle">两份对外 PPT（Product Introduction / Company Introduction）英文检查结果汇总，共 28 项修订建议。</div>
+    <div class="meta">检查日期 2026-08-10</div>
+  </div>
+  <div class="legend">
+    <span class="legend-item"><span class="legend-dot" style="background:#e74c3c"></span> P0 必须修改</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#f39c12"></span> P1 建议优化</span>
+    <span class="legend-dot" style="background:#3498db"></span> P2 需人工核对</span>
+  </div>
+  <div class="table-wrapper">
+    <table>
+      <tbody>
+<tr class="header-row"><th>序号</th><th>级别</th><th>涉及版本</th><th>页码</th><th>原文（问题）</th><th>修改建议</th><th>说明</th><th>负责人</th><th>状态</th></tr>
+<tr class="section-header"><td colspan="9">区块 A｜两版共有（同源素材，建议一次改齐）</td></tr>
+<tr class="data-row"><td>1</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P4 / UNI<br>S10</td> <td>FmsPlus</td> <td>FMS Plus</td> <td>全片品牌名仅此一处写<br>错</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>2</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P8 / UNI<br>S14</td> <td>customer&#x27;s water bill（水单）</td> <td>customer&#x27;s bank receipt / remittance slip</td> <td>“水单”=银行付款回<br>单；直译 water bill 海<br>外客户会误以为“水费<br>账单”</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>3</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P8 / UNI<br>S14</td> <td>submits pre-sales based on the bill</td> <td>submits pre-settlement based on the bill</td> <td>术语与全片统一（pre-<br>settlement）</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>4</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P22 / UNI<br>S20</td> <td>Internet support supports Baidu-style search / AIGC<br>Support Supports One-Click...</td> <td>Internet support: Baidu-style search / AIGC support:<br>one-click intelligent material supplementation</td> <td>“support supports”<br>重复 ×2</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>5</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P28 / UNI<br>S26</td> <td>Finance: Finance calculates revenue and costs...</td> <td>Finance: Calculates revenue and costs...</td> <td>标签后单词完全重复</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>6</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P32 / UNI<br>S2</td> <td>cargowise FMS</td> <td>CargoWise FMS</td> <td>WiseTech 官方品牌名<br>CargoWise</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>7</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P12 / UNI<br>S15</td> <td>CHATGPT</td> <td>ChatGPT</td> <td>OpenAI 官方写法</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>8</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P7 / UNI<br>S13</td> <td>Whether the billing of work orders needs to be<br>checked one by one is time-consuming and<br>labor-intensive.</td> <td>Checking the billing of work orders one by one is<br>time-consuming and labor-intensive.</td> <td>Whether...主语结构逻<br>辑断裂，读不通</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>9</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P26 / UNI<br>S24</td> <td>01.、SEND docking / 04、Financial Management：</td> <td>统一 “01.” 或 “01、”；“Financial Management:”<br>用英文冒号</td> <td>中英标点/序号混用</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>10</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P27 / UNI<br>S25</td> <td>Shenzhen Dening Anda Supply Chain Management<br>Co, Ltd</td> <td>Shenzhen Dening Anda Supply Chain Management<br>Co., Ltd.</td> <td>英文公司名标准写法需<br>加点</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>11</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P27/29/30 /<br>UNI S25/27/28</td> <td>01、02、03、04、 与 05. 混用</td> <td>同一页内统一一种序号格式</td> <td>三个客户案例页同样问<br>题</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>12</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>两版共有</td> <td>FMS P1 / UNI S1</td> <td>（International Logistics Digital Energy Efficiency<br>Solution）</td> <td>(International Logistics Digital Energy Efficiency<br>Solution)</td> <td>封面用了中文括号</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>13</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>两版共有</td> <td>FMS P6 / UNI<br>S12</td> <td>Task collaboration, reducing error rates, and<br>improving customer satisfaction.</td> <td>Task collaboration reduces error rates and improves<br>customer satisfaction.</td> <td>名词短语与两个动名词<br>短语并列不工整</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>14</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>两版共有</td> <td>FMS P9/P12 /<br>UNI S15</td> <td>Intelligent AI enhances office efficiency / AI intelligent<br>document generation</td> <td>AI enhances office efficiency / AI-powered document<br>generation</td> <td>AI 本身即<br>intelligent，语义重复</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>15</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>两版共有</td> <td>FMS P35 / UNI<br>S6</td> <td>Hundred-Person Iron Army Corps Political Commissar</td> <td>Head of the Hundred-Person Sales Team</td> <td>“政委”属军事称谓，<br>用于企业头衔奇怪</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>16</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>两版共有</td> <td>FMS P35 / UNI<br>S6</td> <td>B2B inventory management large-scale ERP systems</td> <td>large-scale B2B inventory-management ERP systems</td> <td>修饰语语序</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>17</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>两版共有</td> <td>FMS P1 / UNI S1</td> <td>digital Intelligence Going global Upgrade</td> <td>统一大小写风格（若为设计排版可忽略）</td> <td>封面标语大小写不统一</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="section-header"><td colspan="9">区块 B｜仅 FMS Plus 版（Product Introduction）</td></tr>
+<tr class="data-row"><td>18</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>仅 FMS Plus</td> <td>FMS P38</td> <td>Business guest 4%</td> <td>Business customer 4%（或 Business client）</td> <td>guest=“宾客”，此<br>处应为“客户”</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>19</td> <td><span class="badge" style="background:#e74c3c">P0</span></td> <td>仅 FMS Plus</td> <td>FMS P17</td> <td>Billing/Statement Generation and Payment Reminder<br>Pre-write-off, settlement actions are advanced to the<br>customer</td> <td>Billing/statement generation and payment reminders;<br>pre-write-off settlement actions are advanced to the<br>customer</td> <td>两个意群缺标点，句子<br>破碎</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>20</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 FMS Plus</td> <td>FMS P10</td> <td>financial closing（页面主标题）</td> <td>Financial Closing</td> <td>标题大小写，其余页均<br>大写开头</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>21</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 FMS Plus</td> <td>FMS P11</td> <td>batch write-off of approved payment write-offs</td> <td>batch write-off of approved payments</td> <td>write-off 重复</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>22</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 FMS Plus</td> <td>FMS P12</td> <td>The SO has been used by other colleagues and needs<br>to be promptly identified.</td> <td>The SO may already be in use by other colleagues and<br>needs to be promptly identified.</td> <td>时态不自然</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>23</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 FMS Plus</td> <td>FMS P17</td> <td>enables mobile picking and sorting equipment picking</td> <td>enables mobile and equipment-based picking and<br>sorting</td> <td>picking 重复</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>24</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 FMS Plus</td> <td>FMS P19</td> <td>digital electronic invoice</td> <td>digital invoice（或 e-invoice）</td> <td>electronic 已含 digital<br>之意</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="section-header"><td colspan="9">区块 C｜仅 UNI FREIGHT 版（Company Introduction）</td></tr>
+<tr class="data-row"><td>25</td> <td><span class="badge" style="background:#f39c12">P1</span></td> <td>仅 UNI FREIGHT</td> <td>UNI S15 / S11</td> <td>material replenishment recognition vs Material<br>Supplementation</td> <td>全片统一（建议统一为 Material Supplementation）</td> <td>同一业务“补料”两种<br>译法</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>26</td> <td><span class="badge" style="background:#3498db">P2</span></td> <td>仅 UNI FREIGHT</td> <td>UNI S15</td> <td>SO import recognition Auto-fill work order<br>information SO duplicate reminder</td> <td>用分号或换行隔开（若为卡片排版可忽略）</td> <td>三个要点同框粘连</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="section-header"><td colspan="9">区块 D｜两版冲突，需人工核对确认</td></tr>
+<tr class="data-row"><td>27</td> <td><span class="badge" style="background:#3498db">P2</span></td> <td>两版不一致</td> <td>UNI S2 vs FMS<br>P32</td> <td>26 years vs 25 years（公司成立年限）</td> <td>与公司确认准确年限后两版统一</td> <td>同一家公司两个说法，<br>对外高风险</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+<tr class="data-row"><td>28</td> <td><span class="badge" style="background:#3498db">P2</span></td> <td>需核对</td> <td>UNI S5</td> <td>DASUN Logistics（Zhong Xiaoxiong）vs Dasein<br>Logistics（Dake）</td> <td>确认是否同一家公司（如中文“大顺”），统一英文拼写</td> <td>两条履历高度相似，疑<br>似同源复制未改全</td> <td></td> <td><span class="status-pending">待修改</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="doc-footer">
+    区块 A＝两版共有（同源素材，一次改齐）｜区块 B＝仅 FMS Plus 版｜区块 C＝仅 UNI FREIGHT 版｜区块 D＝两版冲突，需与公司确认后统一
+  </div>
+</div>
+</body>
+</html>
